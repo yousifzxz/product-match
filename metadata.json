@@ -1,0 +1,6 @@
+{
+  "name": "Visual Product Matcher",
+  "description": "AI-powered visual product similarity analyzer that identifies key attributes and compares visually similar alternatives with detailed difference breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
